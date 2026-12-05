@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BBQ Sport Expo الرياض 2027 | معرض الشواء والرياضة والترفيه</title>
+<meta name="description" content="معرض الشواء والرياضة والترفيه في قرية العمّارية بالرياض، من 16 إلى 20 مارس 2027. مسابقة شواء، تحديات لياقة، أكل، وفعاليات للعائلة.">
+<meta name="theme-color" content="#0e0d0c">
+<meta property="og:title" content="BBQ Sport Expo Riyadh 2027">
+<meta property="og:description" content="معرض الشواء والرياضة والترفيه. 16 إلى 20 مارس 2027، قرية العمّارية، الرياض.">
+<meta property="og:image" content="assets/img/gate.webp">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #0e0d0c;
+  --soft: #171513;
+  --card: #1d1b19;
+  --ink: #f6f1ea;
+  --muted: #b3aaa0;
+  --line: #2e2a27;
+  --brand: #f26a1b;
+  --brand-hi: #ff8a45;
+  --on-brand: #160800;
+  --tint: rgba(242,106,27,.16);
+  --ok: #4ade80;
+  --err: #ff8f80;
+  --f: "Almarai", "Segoe UI", Tahoma, sans-serif;
+  --wrap: 1160px;
+  --gut: clamp(1.1rem, 4vw, 2.5rem);
+  --sec: clamp(4rem, 9vw, 6.5rem);
+  --r: 14px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--f); font-size: 1.0625rem; line-height: 1.75; -webkit-font-smoothing: antialiased; }
+html[lang="en"] body { line-height: 1.6; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; }
+h1, h2, h3 { margin: 0; font-weight: 800; line-height: 1.3; text-wrap: balance; }
+p, dd { text-wrap: pretty; }
+p, ul, ol, dl, dd { margin: 0; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; border-radius: 6px; }
+.wrap { max-width: var(--wrap); margin-inline: auto; padding-inline: var(--gut); }
+.skip { position: absolute; inset-inline-start: -999px; top: 0; z-index: 100; background: var(--brand); color: var(--on-brand); padding: .5rem 1rem; }
+.skip:focus { inset-inline-start: 1rem; top: 1rem; }
+section { padding-block: var(--sec); }
+.alt { background: var(--soft); }
+.h2 { font-size: clamp(1.75rem, 3.6vw, 2.5rem); }
+.lede { margin-top: .6rem; max-width: 60ch; color: var(--muted); font-size: 1.08rem; }
+
+/* buttons */
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: .65rem 1.5rem; border-radius: 999px; border: 0; cursor: pointer;
+  font: inherit; font-weight: 700; font-size: 1rem; text-decoration: none; white-space: nowrap; transition: background-color .15s, color .15s, box-shadow .15s; }
+.btn-main { background: var(--brand); color: var(--on-brand); }
+.btn-main:hover { background: var(--brand-hi); }
+.btn-ghost { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--line); }
+.btn-ghost:hover { box-shadow: inset 0 0 0 1.5px var(--ink); }
+.btn-ghost { box-shadow: inset 0 0 0 1.5px #4a443f; }
+.btn:disabled { opacity: .7; cursor: progress; }
+
+/* header */
+.top { position: fixed; inset: 0 0 auto 0; z-index: 50; transition: background-color .25s, box-shadow .25s; }
+.top.solid { background: rgba(14,13,12,.92); backdrop-filter: blur(10px); box-shadow: 0 1px 0 var(--line); }
+.top .wrap { display: flex; align-items: center; gap: 1.6rem; min-height: 68px; }
+.brand { display: flex; align-items: center; gap: .55rem; text-decoration: none; font-weight: 800; font-size: 1.05rem; direction: ltr; }
+.brand img { width: 38px; height: auto; }
+.brand b { color: var(--brand); }
+.nav { display: flex; gap: 1.5rem; margin-inline-start: auto; }
+.nav a { text-decoration: none; font-size: .98rem; color: #e2d9cf; padding-block: .3rem; }
+.nav a:hover { color: var(--ink); }
+.nav .nav-reg { display: none; }
+.top-act { display: flex; align-items: center; gap: .55rem; }
+.top-act .btn { min-height: 42px; padding: .35rem 1.1rem; font-size: .95rem; }
+.lang { min-width: 44px; min-height: 42px; padding: 0 .7rem; border-radius: 999px; border: 1.5px solid rgba(255,255,255,.3); background: transparent; color: var(--ink); cursor: pointer; font: inherit; font-weight: 700; font-size: .92rem; }
+.lang:hover { border-color: var(--ink); }
+.burger { display: none; }
+
+/* hero */
+.hero { position: relative; isolation: isolate; min-height: 100svh; display: flex; align-items: flex-end; padding: 7rem 0 clamp(2.5rem, 7vh, 4.5rem); }
+.hero-img { position: absolute; inset: 0; z-index: -1; margin: 0; background: #1a1412; }
+.hero-img img { width: 100%; height: 100%; object-fit: cover; object-position: 62% 50%; }
+.hero-img::after { content: ""; position: absolute; inset: 0;
+  background: linear-gradient(0deg, rgba(14,13,12,1) 0%, rgba(14,13,12,.78) 32%, rgba(14,13,12,.3) 62%, rgba(14,13,12,.55) 100%); }
+.hero .wrap { width: 100%; }
+.hero h1 { font-size: clamp(2.3rem, 5.2vw, 4rem); line-height: 1.2; max-width: 16ch; }
+html[lang="en"] .hero h1 { max-width: 22ch; }
+.hero-sub { margin-top: .8rem; color: #ddd3c8; font-size: 1.15rem; max-width: 48ch; }
+.meta { list-style: none; padding: 0; margin-top: 1.4rem; display: flex; flex-wrap: wrap; gap: .5rem 1.8rem; }
+.meta li { display: flex; align-items: center; gap: .55rem; font-weight: 700; }
+.meta svg { flex: none; width: 20px; height: 20px; color: #ddd3c8; }
+.meta .count { font-weight: 400; color: #ddd3c8; }
+.hero-cta { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.8rem; }
+.hero .btn-ghost { box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.5); }
+
+/* zones */
+.zones { list-style: none; padding: 0; margin-top: 2.4rem; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem 1.6rem; }
+.zones li { display: grid; align-content: start; gap: .35rem; }
+.zones img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: var(--r); margin-bottom: .55rem; background: #1a1412; }
+.zones h3 { font-size: 1.2rem; }
+.zones p { color: var(--muted); font-size: 1rem; }
+.zn { display: inline-flex; gap: .3rem; }
+.zn i { display: inline-grid; place-content: center; min-width: 28px; height: 28px; padding: 0 .35rem; border-radius: 999px; background: var(--tint); color: var(--brand-hi); font-style: normal; font-weight: 800; font-size: .85rem; }
+
+/* program */
+.days { list-style: none; padding: 0; margin-top: 1.6rem; display: grid; }
+.days li { display: grid; grid-template-columns: 4.2rem 1fr; gap: 1rem; align-items: center; padding-block: 1rem; }
+.days li + li { border-top: 1px solid var(--line); }
+.days em { font-style: normal; font-weight: 800; font-size: 2rem; line-height: 1; text-align: center; color: var(--ink); }
+.days li.tba em { font-weight: 300; color: var(--muted); }
+.days li.tba b { font-weight: 400; }
+.days b { display: block; font-weight: 700; }
+.days span { color: var(--muted); font-size: .98rem; }
+.prog-cta { margin-top: 1.8rem; }
+
+/* map */
+.map-grid { display: grid; grid-template-columns: 1fr 300px; gap: 2rem; margin-top: 2.2rem; align-items: start; }
+.map-note { display: flex; align-items: center; gap: .8rem; min-height: 68px; margin-bottom: 1rem; padding: .8rem 1rem; border-radius: var(--r); background: var(--card); }
+.map-note i { flex: none; display: grid; place-content: center; width: 38px; height: 38px; border-radius: 50%; background: var(--brand); color: var(--on-brand); font-style: normal; font-weight: 800; }
+.map-note b { display: block; }
+.map-note span span { color: var(--muted); font-size: .97rem; }
+.map-frame { position: relative; border-radius: var(--r); overflow: hidden; }
+.map-frame img { width: 100%; height: auto; }
+.pin { position: absolute; width: 46px; height: 46px; translate: -50% -50%; border-radius: 50%; border: 3px solid #fff; pointer-events: none;
+  box-shadow: 0 0 0 4px var(--brand), 0 0 0 9999px rgba(0,0,0,.4); transition: left .35s ease, top .35s ease; }
+.map-full { display: inline-flex; align-items: center; min-height: 44px; margin-top: .3rem; color: var(--brand-hi); font-weight: 700; font-size: .95rem; text-underline-offset: 4px; }
+.legend { display: grid; gap: 1.2rem; }
+.legend h3 { font-size: .95rem; color: var(--muted); font-weight: 700; margin-bottom: .2rem; }
+.legend button { display: flex; align-items: center; gap: .65rem; width: 100%; min-height: 44px; padding: .25rem .5rem; border: 0; border-radius: 10px; background: none; color: var(--ink); font: inherit; font-size: .98rem; text-align: start; cursor: pointer; }
+.legend button:hover { background: var(--card); }
+.legend button[aria-pressed="true"] { background: var(--tint); font-weight: 700; }
+.legend i { flex: none; display: grid; place-content: center; width: 28px; height: 28px; border-radius: 50%; background: var(--brand); color: var(--on-brand); font-style: normal; font-weight: 800; font-size: .85rem; }
+.legend-note { font-size: .92rem; color: var(--muted); }
+
+/* visit */
+.visit dl { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem 2.4rem; margin-top: 2.2rem; }
+.visit dt { font-weight: 800; font-size: 1.1rem; }
+.visit dd { margin-top: .3rem; color: var(--muted); }
+.visit dd a { display: inline-flex; min-height: 44px; align-items: center; color: var(--brand-hi); font-weight: 700; text-underline-offset: 4px; }
+
+/* register */
+.reg { display: grid; gap: 1.8rem; }
+.reg > * { max-width: 640px; }
+.reg-points { list-style: none; padding: 0; margin-top: 1rem; display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; }
+.reg-points li { display: flex; gap: .6rem; align-items: baseline; }
+.reg-points li::before { content: ""; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--brand); transform: translateY(-2px); }
+.card { padding: clamp(1.4rem, 4vw, 2rem); border-radius: var(--r); background: var(--card); }
+form { display: grid; gap: 1.15rem; }
+form label, fieldset { display: grid; gap: .35rem; }
+form label > span:first-child, legend { font-weight: 700; font-size: .97rem; }
+fieldset { border: 0; padding: 0; margin: 0; }
+legend { margin-bottom: .45rem; }
+input[type="text"], input[type="tel"], select { width: 100%; min-height: 50px; padding: .65rem .9rem; border-radius: 10px; border: 1.5px solid #3d3833; background: var(--bg); color: var(--ink); font: inherit; font-size: 1rem; }
+html[dir="rtl"] input[type="tel"] { text-align: right; }
+select { appearance: none; -webkit-appearance: none; cursor: pointer; padding-inline-end: 2.6rem;
+  background: var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23b3aaa0' stroke-width='2'/%3E%3C/svg%3E") no-repeat left 1rem center; }
+html[dir="ltr"] select { background-position: right 1rem center; }
+::placeholder { color: #8f877e; opacity: 1; }
+input:focus, select:focus { outline: none; border-color: var(--brand); box-shadow: 0 0 0 3px rgba(242,106,27,.22); }
+input[aria-invalid="true"], input[aria-invalid="true"]:focus { border-color: var(--err); }
+input[aria-invalid="true"]:focus { box-shadow: 0 0 0 3px rgba(255,143,128,.2); }
+.err { color: var(--err); font-size: .92rem; }
+.chips { display: flex; flex-wrap: wrap; gap: .5rem; }
+.chip { display: inline-flex; position: relative; cursor: pointer; }
+.chip input { position: absolute; opacity: 0; pointer-events: none; }
+.chip span { display: inline-flex; align-items: center; min-height: 42px; padding: .3rem 1rem; border-radius: 999px; border: 1.5px solid #3d3833; font-size: .95rem; transition: background-color .15s, border-color .15s, color .15s; }
+.chip input:checked + span { background: var(--brand); border-color: var(--brand); color: var(--on-brand); font-weight: 700; }
+.chip input:focus-visible + span { outline: 3px solid #f59e0b; outline-offset: 2px; }
+.done { display: grid; justify-items: center; text-align: center; gap: .7rem; }
+.done:focus { outline: none; }
+.done-ic { display: grid; place-content: center; width: 56px; height: 56px; border-radius: 50%; background: rgba(74,222,128,.14); color: var(--ok); }
+.done h3 { font-size: 1.5rem; }
+.done p { color: var(--muted); max-width: 34ch; }
+.done p bdi { color: var(--ink); font-weight: 800; }
+.done-act { display: grid; justify-items: center; gap: .4rem; margin-top: .5rem; }
+.link-btn { min-height: 44px; padding: 0 .5rem; border: 0; background: none; color: var(--muted); font: inherit; font-size: .95rem; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+.link-btn:hover { color: var(--ink); }
+body.registered .top-act .btn, body.registered .nav .nav-reg { display: none; }
+
+/* footer */
+footer { padding: 2.2rem 0 2.6rem; border-top: 1px solid var(--line); }
+.foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; color: var(--muted); font-size: .93rem; }
+.foot-brand { display: flex; align-items: center; gap: .7rem; }
+.foot-brand img { width: 44px; height: auto; }
+.foot-brand b { display: block; color: var(--ink); direction: ltr; text-align: start; }
+html[dir="rtl"] .foot-brand b { text-align: right; }
+
+/* responsive */
+@media (max-width: 980px) {
+  .zones { grid-template-columns: 1fr 1fr; }
+  .map-grid { grid-template-columns: 1fr; }
+  .legend { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+  .legend-note { grid-column: 1 / -1; }
+  .visit dl { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 820px) {
+  .nav { position: fixed; inset: 68px 0 auto 0; flex-direction: column; gap: 0; padding: .4rem var(--gut) 1.2rem; background: #151312; border-bottom: 1px solid var(--line);
+    box-shadow: 0 20px 30px -20px rgba(0,0,0,.6); opacity: 0; visibility: hidden; transform: translateY(-6px); transition: opacity .2s, transform .2s, visibility .2s; }
+  .nav.open { opacity: 1; visibility: visible; transform: none; }
+  .nav a { padding-block: .8rem; font-size: 1.05rem; color: var(--ink); border-bottom: 1px solid var(--line); }
+  .nav .nav-reg { display: block; color: var(--brand-hi); font-weight: 700; border-bottom: 0; }
+  .top-act { margin-inline-start: auto; }
+  .top-act .btn { min-height: 40px; padding: .3rem .9rem; font-size: .9rem; }
+  .burger { display: grid; place-content: center; gap: 5px; width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid rgba(255,255,255,.3); background: transparent; cursor: pointer; }
+  .burger span { width: 18px; height: 2px; background: var(--ink); transition: transform .2s; }
+  .burger[aria-expanded="true"] span:first-child { transform: translateY(3.5px) rotate(45deg); }
+  .burger[aria-expanded="true"] span:last-child { transform: translateY(-3.5px) rotate(-45deg); }
+}
+@media (max-width: 560px) {
+  .brand span { display: none; }
+  .hero { min-height: 92svh; }
+  .meta { flex-direction: column; gap: .4rem; }
+  .hero-cta .btn { flex: 1; padding-inline: 1rem; }
+  .zones { grid-template-columns: 1fr; gap: 2rem; }
+  .visit dl { grid-template-columns: 1fr; gap: 1.5rem; }
+  .days li { grid-template-columns: 3.2rem 1fr; }
+  .days em { font-size: 1.7rem; }
+  .pin { width: 30px; height: 30px; border-width: 2px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: .01ms !important; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">انتقل إلى المحتوى</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#main" aria-label="BBQ Sport Expo">
+      <img src="assets/img/emblem-320.png" alt="" width="38" height="40">
+      <span>BBQ SPORT <b>EXPO</b></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="الأقسام">
+      <a href="#zones" data-i18n="nav.zones">ماذا ستجد</a>
+      <a href="#program" data-i18n="nav.program">البرنامج</a>
+      <a href="#map" data-i18n="nav.map">الخريطة</a>
+      <a href="#visit" data-i18n="nav.visit">معلومات الزيارة</a>
+      <a class="nav-reg" href="#register" data-i18n="cta.reg">سجّل اهتمامك</a>
+    </nav>
+    <div class="top-act">
+      <button class="lang" id="lang" type="button" aria-label="Switch to English">EN</button>
+      <a class="btn btn-main" href="#register" data-i18n="cta.reg">سجّل اهتمامك</a>
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="القائمة"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <figure class="hero-img"><img src="assets/img/vip-lounge.webp" alt="جلسات المعرض بين النخيل بالليل تحت إضاءة معلّقة" width="1600" height="900" fetchpriority="high"></figure>
+    <div class="wrap">
+      <h1 id="heroTitle" data-i18n="h1">معرض الشواء والرياضة والترفيه</h1>
+      <p class="hero-sub" data-i18n="hero.sub">خمسة أيام في الهواء الطلق على مساحة 10 آلاف متر مربع: مسابقة شواء، وتحديات لياقة، وأكل، وفعاليات للعائلة.</p>
+          <ul class="meta">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span data-i18n="when.d">16 – 20 مارس 2027، من العصر حتى آخر الليل</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-i18n="when.p">قرية العمّارية، الرياض</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg><span class="count" id="count"></span></li>
+          </ul>
+          <div class="hero-cta">
+            <a class="btn btn-main" href="#register" id="heroReg" data-i18n="cta.reg">سجّل اهتمامك</a>
+            <a class="btn btn-ghost" href="#zones" data-i18n="cta.zones">ماذا ستجد في المعرض</a>
+          </div>
+    </div>
+  </section>
+
+  <!-- zones -->
+  <section class="alt" id="zones" aria-labelledby="zonesTitle">
+    <div class="wrap">
+      <h2 class="h2" id="zonesTitle" data-i18n="zones.h">ماذا ستجد في المعرض</h2>
+      <p class="lede" data-i18n="zones.lede">من البوابة الجنوبية حتى جلسات النخيل في الشمال. الأرقام هي أرقام المناطق على الخريطة.</p>
+      <ul class="zones">
+        <li><img src="assets/img/reception.webp" alt="" loading="lazy" width="1338" height="753"><span class="zn"><i>1</i></span><h3 data-i18n="s1.h">البوابة والاستقبال</h3><p data-i18n="s1.p">الدخول من البوابة الجنوبية، والاستقبال والمصلى بجانبها مباشرة.</p></li>
+        <li><img src="assets/img/food-court.webp" alt="" loading="lazy" width="1600" height="900"><span class="zn"><i>11</i><i>12</i></span><h3 data-i18n="s2.h">الفود كورت وعربات الطعام</h3><p data-i18n="s2.p">مطاعم وجلسات مشتركة، وصف من عربات الطعام، ومنيو يوضّح البروتين والسعرات.</p></li>
+        <li><img src="assets/img/bbq-competition.webp" alt="" loading="lazy" width="1600" height="900"><span class="zn"><i>5</i><i>26</i></span><h3 data-i18n="s5.h">مسابقة الشواء</h3><p data-i18n="s5.p">ساحة 12×12 متراً تتنافس فيها الفرق، وشواء حي مع فرصة للتذوّق.</p></li>
+        <li><img src="assets/img/sports-club.webp" alt="" loading="lazy" width="1600" height="900"><span class="zn"><i>28</i><i>25</i></span><h3 data-i18n="s3.h">تحديات اللياقة وكأس الأندية</h3><p data-i18n="s3.p">أنهِ تحدّياً واحصل على قسيمة، وتابع أندية الرياض تتنافس على الملعب خمسة أيام.</p></li>
+        <li><img src="assets/img/stage.webp" alt="" loading="lazy" width="1600" height="900"><span class="zn"><i>4</i></span><h3 data-i18n="s4.h">المسرح الرئيسي</h3><p data-i18n="s4.p">ورش تحضير الوجبات، والعروض، ولوحة النتائج المباشرة، وتتويج الفائزين.</p></li>
+        <li><img src="assets/img/vip-lounge.webp" alt="" loading="lazy" width="1600" height="900"><span class="zn"><i>27</i><i>10</i></span><h3 data-i18n="s6.h">العائلات وجلسات النخيل</h3><p data-i18n="s6.p">منطقة ألعاب للأطفال، وجلسات أرضية بين النخيل، وخيام للشاي.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- program -->
+  <section id="program" aria-labelledby="progTitle">
+    <div class="wrap">
+      <h2 class="h2" id="progTitle" data-i18n="prog.h">البرنامج</h2>
+      <p class="lede" data-i18n="prog.lede">جدول كل يوم بالساعة يُنشر هنا قريباً.</p>
+      <ol class="days">
+        <li><em>16</em><div><b data-i18n="d1">الثلاثاء 16 مارس</b><span data-i18n="d1.t">ليلة الافتتاح وانطلاق كأس الأندية</span></div></li>
+        <li class="tba"><em>17</em><div><b data-i18n="d2">الأربعاء 17 مارس</b><span data-i18n="soon">تُعلن الفقرات قريباً</span></div></li>
+        <li class="tba"><em>18</em><div><b data-i18n="d3">الخميس 18 مارس</b><span data-i18n="soon">تُعلن الفقرات قريباً</span></div></li>
+        <li class="tba"><em>19</em><div><b data-i18n="d4">الجمعة 19 مارس</b><span data-i18n="soon">تُعلن الفقرات قريباً</span></div></li>
+        <li><em>20</em><div><b data-i18n="d5">السبت 20 مارس</b><span data-i18n="d5.t">نهائي كأس الأندية، ثم عرض درونز فوق المعرض (مشروط بالتصريح)</span></div></li>
+      </ol>
+      <a class="btn btn-ghost prog-cta" href="#register" data-i18n="prog.cta">أرسلوا لي البرنامج عند نشره</a>
+    </div>
+  </section>
+
+  <!-- map -->
+  <section class="alt" id="map" aria-labelledby="mapTitle">
+    <div class="wrap">
+      <h2 class="h2" id="mapTitle" data-i18n="map.h">خريطة المعرض</h2>
+      <p class="lede" data-i18n="map.lede">اختر مكاناً من القائمة لترى موقعه وما فيه.</p>
+      <div class="map-grid">
+        <div>
+          <p class="map-note" id="mapNote" aria-live="polite" hidden><i></i><span><b></b><span></span></span></p>
+          <div class="map-frame">
+            <img src="assets/img/masterplan.webp" alt="المخطط العام للمعرض بالمناطق المرقمة" width="1672" height="941" loading="lazy">
+            <span class="pin" id="pin" hidden></span>
+          </div>
+          <a class="map-full" href="assets/img/masterplan.webp" target="_blank" rel="noopener" data-i18n="map.full">افتح الخريطة بحجم كامل</a>
+        </div>
+        <div class="legend" id="legend">
+          <div>
+            <h3 data-i18n="lg.food">أكل وشواء</h3>
+            <button type="button" data-x="28.9" data-y="71.4"><i>11</i><span data-i18n="z11">الفود كورت</span></button>
+            <button type="button" data-x="30.2" data-y="53.9"><i>12</i><span data-i18n="z12">شارع عربات الطعام</span></button>
+            <button type="button" data-x="67.4" data-y="59.2"><i>5</i><span data-i18n="z5">مسابقة الشواء</span></button>
+            <button type="button" data-x="73.6" data-y="66.6"><i>26</i><span data-i18n="z26">شواء حي وتذوّق</span></button>
+          </div>
+          <div>
+            <h3 data-i18n="lg.sport">رياضة وعروض</h3>
+            <button type="button" data-x="57.7" data-y="55.2"><i>4</i><span data-i18n="z4">المسرح الرئيسي</span></button>
+            <button type="button" data-x="40.2" data-y="71.4"><i>28</i><span data-i18n="z28">تحديات اللياقة</span></button>
+            <button type="button" data-x="40.4" data-y="54.2"><i>25</i><span data-i18n="z25">ملعب كرة القدم</span></button>
+            <button type="button" data-x="58.3" data-y="36.9"><i>6</i><span data-i18n="z6">منطقة الفعاليات</span></button>
+          </div>
+          <div>
+            <h3 data-i18n="lg.fam">عائلات وجلسات</h3>
+            <button type="button" data-x="43.5" data-y="10.8"><i>27</i><span data-i18n="z27">العائلات والأطفال</span></button>
+            <button type="button" data-x="30.9" data-y="8.7"><i>10</i><span data-i18n="z10">جلسات النخيل وخيام الشاي</span></button>
+            <button type="button" data-x="76.8" data-y="89.6"><i>22</i><span data-i18n="z22">كابينة التصوير</span></button>
+          </div>
+          <div>
+            <h3 data-i18n="lg.shop">تسوق وأجنحة</h3>
+            <button type="button" data-x="20.9" data-y="50.7"><i>19</i><span data-i18n="z19">منطقة التسوق</span></button>
+            <button type="button" data-x="12.0" data-y="82.4"><i>18</i><span data-i18n="z18">أجنحة الأندية</span></button>
+            <button type="button" data-x="64.6" data-y="82.8"><i>13</i><span data-i18n="z13">أجنحة العارضين</span></button>
+            <button type="button" data-x="45.6" data-y="89.1"><i>20</i><span data-i18n="z20">الأكشاك</span></button>
+          </div>
+          <div>
+            <h3 data-i18n="lg.svc">خدمات</h3>
+            <button type="button" data-x="29.0" data-y="89.3"><i>1</i><span data-i18n="z1">البوابة الرئيسية</span></button>
+            <button type="button" data-x="26.7" data-y="78.7"><i>2</i><span data-i18n="z2">الاستقبال والاستعلامات</span></button>
+            <button type="button" data-x="40.0" data-y="87.3"><i>3</i><span data-i18n="z3">المصلى</span></button>
+            <button type="button" data-x="5.5" data-y="32.8"><i>24</i><span data-i18n="z24">مواقف السيارات</span></button>
+          </div>
+          <p class="legend-note" data-i18n="lg.note">دورات المياه والإسعاف والأمن موزّعة في أكثر من نقطة، ومعلَّمة على الخريطة.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- visit -->
+  <section class="visit" id="visit" aria-labelledby="visitTitle">
+    <div class="wrap">
+      <h2 class="h2" id="visitTitle" data-i18n="visit.h">معلومات الزيارة</h2>
+      <dl>
+        <div><dt data-i18n="v1">المكان</dt><dd><span data-i18n="v1.p">قرية العمّارية، الرياض.</span><br><a href="https://www.google.com/maps/search/?api=1&query=Al+Ammariyah+Riyadh" target="_blank" rel="noopener" data-i18n="v1.a">افتح في خرائط Google</a></dd></div>
+        <div><dt data-i18n="v2">المواعيد</dt><dd data-i18n="v2.p">من 16 إلى 20 مارس 2027، من العصر حتى آخر الليل. تُعلن الساعات بالتحديد قريباً.</dd></div>
+        <div><dt data-i18n="v3">الدخول</dt><dd data-i18n="v3.p">تُعلن تفاصيل الدخول قريباً. سجّل اهتمامك لتكون أول من يعرف.</dd></div>
+        <div><dt data-i18n="v4">مواقف السيارات</dt><dd data-i18n="v4.p">مواقف الزوار في الجهة الغربية، والبوابة الرئيسية في الجهة الجنوبية.</dd></div>
+        <div><dt data-i18n="v5">العائلات</dt><dd data-i18n="v5.p">منطقة ألعاب للأطفال في الجهة الشمالية، مفصولة بسياج عن منطقة التحميل.</dd></div>
+        <div><dt data-i18n="v6">الخدمات</dt><dd data-i18n="v6.p">مصلى بجانب البوابة، ودورات مياه وإسعاف ومغاسل في أكثر من نقطة.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- register -->
+  <section class="alt" id="register" aria-labelledby="regTitle">
+    <div class="wrap reg">
+      <div>
+        <h2 class="h2" id="regTitle" data-i18n="reg.h">سجّل اهتمامك</h2>
+        <p class="lede" data-i18n="reg.lede">نرسل لك تفاصيل الدخول والبرنامج فور الإعلان عنها، ولا شيء غير ذلك.</p>
+        <ul class="reg-points">
+          <li data-i18n="reg.p1">تفاصيل الدخول وساعات الفتح</li>
+          <li data-i18n="reg.p2">جدول كل يوم بالساعة</li>
+          <li data-i18n="reg.p3">موعد نهائي كأس الأندية وعرض الدرونز</li>
+        </ul>
+      </div>
+      <div class="card">
+        <form id="form" novalidate>
+          <label>
+            <span data-i18n="r.name">الاسم</span>
+            <input type="text" name="name" id="fName" autocomplete="name" required aria-describedby="eName">
+            <span class="err" id="eName" hidden></span>
+          </label>
+          <label>
+            <span data-i18n="r.phone">رقم الجوال</span>
+            <input type="tel" name="phone" id="fPhone" autocomplete="tel" inputmode="tel" dir="ltr" placeholder="05XXXXXXXX" required aria-describedby="ePhone">
+            <span class="err" id="ePhone" hidden></span>
+          </label>
+          <label>
+            <span data-i18n="r.count">عدد الأشخاص</span>
+            <select name="count"><option value="1">1</option><option value="2" selected>2</option><option value="3-5">3 - 5</option><option value="6+">6+</option></select>
+          </label>
+          <fieldset>
+            <legend data-i18n="r.int">ما الذي يهمّك؟</legend>
+            <div class="chips">
+              <label class="chip"><input type="checkbox" name="interest" value="bbq"><span data-i18n="r.i1">الشواء والأكل</span></label>
+              <label class="chip"><input type="checkbox" name="interest" value="fitness"><span data-i18n="r.i2">تحديات اللياقة</span></label>
+              <label class="chip"><input type="checkbox" name="interest" value="family"><span data-i18n="r.i3">فعاليات العائلة</span></label>
+              <label class="chip"><input type="checkbox" name="interest" value="clubs"><span data-i18n="r.i4">كأس الأندية</span></label>
+            </div>
+          </fieldset>
+          <p class="err" id="eSend" role="alert" hidden></p>
+          <button class="btn btn-main" type="submit" id="submit" data-i18n="r.submit">سجّل اهتمامي</button>
+        </form>
+        <div class="done" id="ok" role="status" tabindex="-1" hidden>
+          <span class="done-ic" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          <h3 id="okH"></h3>
+          <p id="okP"></p>
+          <div class="done-act">
+            <button class="btn btn-ghost" type="button" id="again" data-i18n="r.again">تسجيل شخص آخر</button>
+            <button class="link-btn" type="button" id="edit" data-i18n="r.edit">تعديل الرقم أو البيانات</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div class="foot-brand">
+      <img src="assets/img/emblem-320.png" alt="" width="44" height="46">
+      <div><b>BBQ SPORT EXPO</b><span data-i18n="foot.t">معرض الشواء والرياضة والترفيه، الرياض 2027</span></div>
+    </div>
+    <p data-i18n="foot.c">بيانات التواصل وحسابات التواصل الاجتماعي قريباً.</p>
+  </div>
+</footer>
+
+<script>
+(() => {
+  // event settings
+  const OPEN_AT = new Date("2027-03-16T16:00:00+03:00");   // TODO confirm opening hour
+  const CLOSE_AT = new Date("2027-03-20T23:59:00+03:00");
+  const FORM_ENDPOINT = ""; // set to the form backend URL
+
+  const $ = (s, el = document) => el.querySelector(s);
+  const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+
+  // language
+  const EN = {
+    "skip": "Skip to content", "nav.zones": "What's on", "nav.program": "Program", "nav.map": "Map", "nav.visit": "Visit info",
+    "cta.reg": "Register interest", "cta.zones": "What's at the expo",
+    "h1": "Barbecue, Sport and Entertainment Expo",
+    "hero.sub": "Five days outdoors across 10,000 m²: a barbecue competition, fitness challenges, food, and activities for the whole family.",
+    "when.d": "16 – 20 March 2027, late afternoon until late at night", "when.p": "Al-Ammariyah Village, Riyadh",
+    "zones.h": "What's at the expo", "zones.lede": "From the south gate to the palm lounges in the north. Numbers match the zones on the map.",
+    "s1.h": "Gate and reception", "s1.p": "Enter through the south gate, with reception and the prayer area right beside it.",
+    "s2.h": "Food court and food trucks", "s2.p": "Restaurants and shared seating, a row of food trucks, and a menu that shows protein and calories.",
+    "s5.h": "BBQ competition", "s5.p": "A 12 × 12 m arena where teams compete, plus live grilling with tastings.",
+    "s3.h": "Fitness challenges and the Clubs Cup", "s3.p": "Finish a challenge to earn a voucher, and watch Riyadh clubs compete on the pitch for five days.",
+    "s4.h": "Main stage", "s4.p": "Meal-prep workshops, shows, a live leaderboard and the winners' ceremony.",
+    "s6.h": "Families and palm lounges", "s6.p": "A kids' play area, floor seating among the palms, and tea tents.",
+    "prog.h": "Program", "prog.lede": "The hour-by-hour schedule for each day will be posted here soon.", "prog.cta": "Send me the program when it's out",
+    "d1": "Tuesday 16 March", "d1.t": "Opening night and the Clubs Cup kicks off", "d2": "Wednesday 17 March", "d3": "Thursday 18 March", "d4": "Friday 19 March",
+    "soon": "Line-up announced soon", "d5": "Saturday 20 March", "d5.t": "Clubs Cup final, then a drone show over the expo (subject to permit)",
+    "map.h": "Expo map", "map.lede": "Pick a place from the list to see where it is and what's there.", "map.full": "Open full-size map",
+    "lg.food": "Food and barbecue", "lg.sport": "Sport and shows", "lg.fam": "Families and lounges", "lg.shop": "Shopping and booths", "lg.svc": "Services",
+    "z11": "Food court", "z12": "Food truck street", "z26": "Live BBQ and tasting", "z5": "BBQ competition", "z4": "Main stage", "z28": "Fitness challenges",
+    "z25": "Football pitch", "z6": "Activation zone", "z27": "Families and kids", "z10": "Palm seating and tea tents", "z22": "Photo booth",
+    "z19": "Retail zone", "z18": "Sports club booths", "z13": "Exhibitor booths", "z20": "Kiosks", "z1": "Main gate", "z2": "Reception and info",
+    "z3": "Prayer area", "z24": "Parking", "lg.note": "Restrooms, first aid and security are at several points, marked on the map.",
+    "nz11": "Restaurants and shared seating next to reception.", "nz12": "A row of food trucks along the walkway.", "nz26": "Grilling in front of you, with tastings.",
+    "nz5": "A 12 × 12 m arena where teams compete on the grills.", "nz4": "A hexagon stage for workshops, shows and the winners' ceremony.",
+    "nz28": "Finish a challenge with the clubs and earn a voucher.", "nz25": "Clubs Cup matches in the middle of the expo.", "nz6": "Hands-on experiences and activities from sponsors.",
+    "nz27": "Play and entertainment for kids on the quiet north side.", "nz10": "Floor seating among the palms, and tea tents.", "nz22": "A souvenir photo of your night at the expo.",
+    "nz19": "Shops and products from exhibitors.", "nz18": "Booths of the participating sports clubs.", "nz13": "Booths of participating companies and brands.",
+    "nz20": "Small kiosks near the gate.", "nz1": "Entry is on the south side.", "nz2": "Right behind the gate, for any question about events and places.",
+    "nz3": "A tent next to the entrance.", "nz24": "Visitor parking on the west side of the expo.",
+    "visit.h": "Visit info", "v1": "Where", "v1.p": "Al-Ammariyah Village, Riyadh.", "v1.a": "Open in Google Maps",
+    "v2": "When", "v2.p": "16–20 March 2027, late afternoon until late at night. Exact hours announced soon.",
+    "v3": "Entry", "v3.p": "Entry details will be announced soon. Register your interest to be the first to know.",
+    "v4": "Parking", "v4.p": "Visitor parking is on the west side; the main gate is on the south side.",
+    "v5": "Families", "v5.p": "A kids' play area on the north side, fenced off from the loading area.",
+    "v6": "Services", "v6.p": "A prayer area by the gate, plus restrooms, first aid and handwash points across the site.",
+    "reg.h": "Register your interest", "reg.lede": "We'll send you entry details and the program as soon as they're announced, and nothing else.",
+    "reg.p1": "Entry details and opening hours", "reg.p2": "The hour-by-hour schedule for each day", "reg.p3": "When the Clubs Cup final and the drone show start",
+    "r.name": "Name", "r.phone": "Mobile number", "r.count": "Number of people", "r.int": "What are you into?",
+    "r.i1": "Barbecue and food", "r.i2": "Fitness challenges", "r.i3": "Family activities", "r.i4": "Clubs Cup",
+    "r.submit": "Register my interest", "r.sending": "Registering…",
+    "r.ok.h": "You're registered", "r.ok": "We'll text the details to {n} as soon as they're announced.",
+    "r.back.h": "You're already registered", "r.upd.h": "Your details are updated", "r.edit": "Change my number or details", "cta.mine": "View my registration", "r.again": "Register someone else",
+    "e.name": "Enter your name.", "e.phone": "Enter a Saudi mobile number, for example 0512345678.", "e.send": "Your registration didn't go through. Check your connection and try again.",
+    "foot.t": "Barbecue, sport and entertainment expo, Riyadh 2027", "foot.c": "Contact details and social accounts coming soon.",
+    "cd.live": "The expo is open now", "cd.over": "See you next year"
+  };
+  const AR = {
+    "nz11": "مطاعم وجلسات مشتركة بجانب الاستقبال.", "nz12": "صف من عربات الطعام على امتداد الممر.", "nz26": "شواء أمام عينيك مع فرصة للتذوّق.",
+    "nz5": "ساحة 12×12 متراً تتنافس فيها الفرق على الشوايات.", "nz4": "مسرح سداسي للورش والعروض وتتويج الفائزين.",
+    "nz28": "أنهِ تحدّياً مع الأندية واحصل على قسيمة.", "nz25": "مباريات كأس الأندية في وسط المعرض.", "nz6": "تجارب وفعاليات تفاعلية من الرعاة.",
+    "nz27": "ألعاب وترفيه للأطفال في الجهة الشمالية الهادئة.", "nz10": "جلسات أرضية بين النخيل وخيام للشاي.", "nz22": "صورة تذكارية من ليلتك في المعرض.",
+    "nz19": "متاجر ومنتجات من العارضين.", "nz18": "أجنحة الأندية الرياضية المشاركة.", "nz13": "أجنحة الشركات والعلامات المشاركة.",
+    "nz20": "أكشاك صغيرة قرب البوابة.", "nz1": "الدخول من الجهة الجنوبية.", "nz2": "خلف البوابة مباشرة، لأي سؤال عن الفعاليات والأماكن.",
+    "nz3": "خيمة بجانب المدخل.", "nz24": "مواقف الزوار في الجهة الغربية من المعرض.",
+    "r.sending": "جارٍ التسجيل…",
+    "r.ok.h": "تم تسجيلك", "r.ok": "سنرسل التفاصيل إلى {n} فور الإعلان عنها.", "r.back.h": "أنت مسجّل بالفعل", "r.upd.h": "تم تحديث بياناتك", "cta.mine": "عرض تسجيلي",
+    "e.name": "اكتب اسمك.", "e.phone": "اكتب رقم جوال سعودي، مثل 0512345678.", "e.send": "لم يكتمل التسجيل. تأكد من اتصالك وحاول مرة أخرى.",
+    "cd.live": "المعرض مفتوح الآن", "cd.over": "نراكم العام القادم"
+  };
+  $$("[data-i18n]").forEach(el => { AR[el.dataset.i18n] ??= el.textContent.trim(); });
+  let lang = localStorage.getItem("bbq-lang") === "en" ? "en" : "ar";
+  const t = k => (lang === "en" ? EN[k] : AR[k]) ?? AR[k] ?? k;
+  const langHooks = [];
+
+  function applyLang() {
+    const html = document.documentElement;
+    html.lang = lang; html.dir = lang === "ar" ? "rtl" : "ltr";
+    $$("[data-i18n]").forEach(el => { el.textContent = t(el.dataset.i18n); });
+    const b = $("#lang");
+    b.textContent = lang === "ar" ? "EN" : "عربي";
+    b.setAttribute("aria-label", lang === "ar" ? "Switch to English" : "التبديل إلى العربية");
+    document.title = lang === "ar" ? "BBQ Sport Expo الرياض 2027 | معرض الشواء والرياضة والترفيه" : "BBQ Sport Expo Riyadh 2027 | Barbecue, sport and entertainment";
+    langHooks.forEach(f => f());
+  }
+  $("#lang").addEventListener("click", () => {
+    lang = lang === "ar" ? "en" : "ar";
+    localStorage.setItem("bbq-lang", lang);
+    applyLang();
+  });
+
+  // header
+  const topBar = $(".top");
+  const onScroll = () => topBar.classList.toggle("solid", scrollY > 30 || nav.classList.contains("open"));
+  addEventListener("scroll", onScroll, { passive: true });
+
+  // menu
+  const nav = $("#nav"), burger = $("#burger");
+  const setMenu = open => { nav.classList.toggle("open", open); burger.setAttribute("aria-expanded", String(open)); onScroll(); };
+  burger.addEventListener("click", () => setMenu(!nav.classList.contains("open")));
+  $$("#nav a").forEach(a => a.addEventListener("click", () => setMenu(false)));
+  document.addEventListener("keydown", e => { if (e.key === "Escape") setMenu(false); });
+  document.addEventListener("click", e => { if (nav.classList.contains("open") && !nav.contains(e.target) && !burger.contains(e.target)) setMenu(false); });
+
+  // countdown
+  const arDays = n => {
+    const r = n % 100;
+    if (n === 1) return "يوم واحد";
+    if (n === 2) return "يومان";
+    if (r >= 3 && r <= 10) return `${n} أيام`;
+    if (r >= 11 && r <= 99) return `${n} يوماً`;
+    return `${n} يوم`;
+  };
+  function tick() {
+    const now = new Date(), el = $("#count");
+    if (now >= OPEN_AT) { el.textContent = t(now >= CLOSE_AT ? "cd.over" : "cd.live"); return; }
+    const d = Math.ceil((OPEN_AT - now) / 86400000);
+    el.textContent = lang === "ar" ? `باقي ${arDays(d)} على الافتتاح` : `${d} ${d === 1 ? "day" : "days"} until opening`;
+  }
+  langHooks.push(tick);
+  setInterval(tick, 60000);
+
+  // map finder
+  const pin = $("#pin"), zones = $$("#legend button"), note = $("#mapNote");
+  let picked = null;
+  const showNote = () => {
+    if (!picked) return;
+    const k = $("span", picked).dataset.i18n;
+    $("i", note).textContent = $("i", picked).textContent;
+    $("b", note).textContent = t(k); $("span > span", note).textContent = t("n" + k);
+    note.hidden = false;
+  };
+  langHooks.push(showNote);
+  zones.forEach(b => {
+    b.setAttribute("aria-pressed", "false");
+    b.addEventListener("click", () => {
+      picked = b;
+      zones.forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+      pin.style.left = b.dataset.x + "%"; pin.style.top = b.dataset.y + "%"; pin.hidden = false;
+      showNote();
+      if (matchMedia("(max-width: 980px)").matches) requestAnimationFrame(() => note.scrollIntoView({ behavior: "smooth", block: "start" }));
+    });
+  });
+
+  // form
+  const form = $("#form"), fName = $("#fName"), fPhone = $("#fPhone"), eSend = $("#eSend"), ok = $("#ok"), submit = $("#submit");
+  const normPhone = v => v.replace(/[\s-]/g, "").replace(/[٠-٩]/g, d => "٠١٢٣٤٥٦٧٨٩".indexOf(d));
+  const checks = [
+    { f: fName, out: $("#eName"), key: "e.name", ok: () => fName.value.trim() !== "" },
+    { f: fPhone, out: $("#ePhone"), key: "e.phone", ok: () => /^(05\d{8}|(\+|00)?9665\d{8})$/.test(normPhone(fPhone.value)) }
+  ];
+  function check(c) {
+    const good = c.ok();
+    if (good) { c.f.removeAttribute("aria-invalid"); c.out.hidden = true; delete c.out.dataset.i18n; }
+    else { c.f.setAttribute("aria-invalid", "true"); c.out.dataset.i18n = c.key; c.out.textContent = t(c.key); c.out.hidden = false; }
+    return good;
+  }
+  // don't validate on blur while the submit button is being pressed
+  let pressingSubmit = false;
+  submit.addEventListener("pointerdown", () => { pressingSubmit = true; });
+  addEventListener("pointerup", () => setTimeout(() => { pressingSubmit = false; }), true);
+  checks.forEach(c => {
+    c.f.addEventListener("blur", () => { if (c.f.value && !pressingSubmit) check(c); });
+    c.f.addEventListener("input", () => { if (c.f.hasAttribute("aria-invalid")) check(c); });
+  });
+
+  // remember this visitor's registration
+  const ME_KEY = "bbq-me";
+  let me = null, okState = "r.ok.h", editing = false;
+  try { me = JSON.parse(localStorage.getItem(ME_KEY) || "null"); } catch {}
+  const showDone = state => {
+    okState = state;
+    $("#okH").textContent = t(state);
+    const p = $("#okP"); p.textContent = "";
+    const [a, b] = t("r.ok").split("{n}");
+    const n = document.createElement("bdi"); n.dir = "ltr"; n.textContent = me ? me.phone : "";
+    p.append(a, n, b);
+    form.hidden = true; ok.hidden = false;
+    document.body.classList.add("registered");
+    const hr = $("#heroReg"); hr.dataset.i18n = "cta.mine"; hr.textContent = t("cta.mine");
+  };
+  langHooks.push(() => { if (!ok.hidden) showDone(okState); });
+  if (me) showDone("r.back.h");
+  $("#edit").addEventListener("click", () => {
+    editing = true;
+    fName.value = me.name; fPhone.value = me.phone; form.elements.count.value = me.count;
+    $$("input[name=interest]", form).forEach(i => { i.checked = me.interests.includes(i.value); });
+    ok.hidden = true; form.hidden = false; fPhone.focus(); fPhone.select();
+  });
+  $("#again").addEventListener("click", () => { editing = false; form.reset(); ok.hidden = true; form.hidden = false; fName.focus(); });
+
+  form.addEventListener("submit", async e => {
+    e.preventDefault();
+    eSend.hidden = true;
+    const bad = checks.filter(c => !check(c));
+    if (bad.length) { bad[0].f.focus(); return; }
+    const entry = {
+      name: fName.value.trim(), phone: normPhone(fPhone.value), count: form.elements.count.value,
+      interests: $$("input[name=interest]:checked", form).map(i => i.value), lang, at: new Date().toISOString()
+    };
+    submit.disabled = true; submit.textContent = t("r.sending");
+    let dup = false;
+    try {
+      if (FORM_ENDPOINT) {
+        const r = await fetch(FORM_ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(entry) });
+        if (!r.ok) throw new Error(r.status);
+      } else {
+        let list = JSON.parse(localStorage.getItem("bbq-registrations") || "[]");
+        if (editing && me) list = list.filter(x => x.phone !== me.phone);
+        dup = list.some(x => x.phone === entry.phone);
+        list = list.filter(x => x.phone !== entry.phone);
+        list.push(entry); localStorage.setItem("bbq-registrations", JSON.stringify(list));
+        console.info("FORM_ENDPOINT is empty: registration kept in this browser only.");
+      }
+      const state = editing ? "r.upd.h" : dup ? "r.back.h" : "r.ok.h";
+      me = entry; editing = false;
+      localStorage.setItem(ME_KEY, JSON.stringify(me));
+      form.reset(); showDone(state); ok.focus();
+    } catch {
+      eSend.dataset.i18n = "e.send"; eSend.textContent = t("e.send"); eSend.hidden = false;
+    } finally {
+      submit.disabled = false; submit.textContent = t("r.submit");
+    }
+  });
+
+  applyLang();
+})();
+</script>
+</body>
+</html>
